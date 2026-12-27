@@ -2,7 +2,7 @@
 
 # Vexmate
 
-A screen chess coach for practice games against bots, for Windows on ARM64.
+A screen chess coach for practice games against bots.
 
 - Reads the board from your screen
 - Hints from Stockfish, or human-like hints from Maia 3
