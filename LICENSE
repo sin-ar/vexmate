@@ -8,6 +8,13 @@ without written permission from the author.
 Third-party components (such as Stockfish and Maia) are not covered
 by this notice. They remain under their own licenses, and nothing here
 limits the rights those licenses give you.
+
+Vexmate, including its source code, name, icon and design,
+is owned by sin-ar. No ownership rights are transferred to anyone
+by downloading or using it.
+
+This does not apply to third-party components,
+which belong to their own authors.
  
 Stockfish (GPL-3.0): https://github.com/official-stockfish/Stockfish
 Maia (GPL-3.0): https://github.com/CSSLab/maia-chess
