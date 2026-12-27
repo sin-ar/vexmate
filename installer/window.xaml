@@ -1,0 +1,118 @@
+<Window xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Vexmate Setup" Width="620" SizeToContent="Height" WindowStartupLocation="CenterScreen"
+        WindowStyle="None" ResizeMode="NoResize" AllowsTransparency="True" Background="Transparent"
+        FontFamily="Segoe UI">
+  <Window.Resources>
+    <Style x:Key="Bar" TargetType="ProgressBar">
+      <Setter Property="Foreground" Value="#FF8A3C"/>
+      <Setter Property="Template">
+        <Setter.Value>
+          <ControlTemplate TargetType="ProgressBar">
+            <Grid ClipToBounds="True">
+              <Border x:Name="PART_Track" Background="#1C202B" CornerRadius="3"/>
+              <Grid x:Name="PART_Indicator" HorizontalAlignment="Left" ClipToBounds="True">
+                <Border Background="{TemplateBinding Foreground}" CornerRadius="3"/>
+                <Rectangle x:Name="PART_GlowRect" Width="90" HorizontalAlignment="Left" Fill="#66FFFFFF"/>
+              </Grid>
+            </Grid>
+          </ControlTemplate>
+        </Setter.Value>
+      </Setter>
+    </Style>
+  </Window.Resources>
+  <Border Background="#090A0E" BorderBrush="#FF8A3C" BorderThickness="1.5" CornerRadius="14">
+    <StackPanel>
+      <Grid x:Name="header" Background="#12151D" Height="86">
+        <Image x:Name="logo" Width="56" Height="56" HorizontalAlignment="Left" Margin="24,0,0,0" RenderOptions.BitmapScalingMode="HighQuality"/>
+        <StackPanel Margin="94,0,0,0" VerticalAlignment="Center">
+          <TextBlock Text="VEXMATE" Foreground="#FFFFFF" FontSize="30" FontWeight="Black" FontStyle="Italic"/>
+          <TextBlock Text="First-time setup for Windows ARM64. Downloads once, then works offline." Foreground="#8B93A5" FontSize="12"/>
+        </StackPanel>
+        <Button x:Name="close" Content="X" Width="32" Height="32" HorizontalAlignment="Right" VerticalAlignment="Top"
+                Margin="0,14,14,0" Background="#161A23" Foreground="#FFFFFF" BorderBrush="#353C4B"/>
+      </Grid>
+      <Grid Margin="28,20,28,6">
+        <TextBlock x:Name="percent" Text="0%" Foreground="#FF8A3C" FontSize="44" FontWeight="Black" FontStyle="Italic"/>
+        <StackPanel HorizontalAlignment="Right" VerticalAlignment="Center">
+          <TextBlock x:Name="amount" Foreground="#FFFFFF" FontSize="13" HorizontalAlignment="Right"/>
+          <TextBlock x:Name="speed" Foreground="#8B93A5" FontSize="12" HorizontalAlignment="Right"/>
+        </StackPanel>
+      </Grid>
+      <ProgressBar x:Name="bar_all" Height="12" Margin="28,0,28,22" Maximum="100" Style="{StaticResource Bar}"/>
+      <StackPanel Margin="28,0,28,0">
+      <Grid x:Name="row_python" Margin="0,0,0,13">
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Python 3.12" Foreground="#FFFFFF" FontSize="14" FontWeight="SemiBold"/>
+          <TextBlock Text="Runs the coach" Foreground="#6F778A" FontSize="12" Margin="10,2,0,0"/>
+        </StackPanel>
+        <TextBlock x:Name="text_python" HorizontalAlignment="Right" Foreground="#AAB1C2" FontSize="12"/>
+        <ProgressBar x:Name="bar_python" Grid.Row="1" Height="6" Margin="0,6,0,0" Maximum="100" Style="{StaticResource Bar}"/>
+      </Grid>
+      <Grid x:Name="row_engine" Margin="0,0,0,13">
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Stockfish 19" Foreground="#FFFFFF" FontSize="14" FontWeight="SemiBold"/>
+          <TextBlock Text="The strongest hint brain" Foreground="#6F778A" FontSize="12" Margin="10,2,0,0"/>
+        </StackPanel>
+        <TextBlock x:Name="text_engine" HorizontalAlignment="Right" Foreground="#AAB1C2" FontSize="12"/>
+        <ProgressBar x:Name="bar_engine" Grid.Row="1" Height="6" Margin="0,6,0,0" Maximum="100" Style="{StaticResource Bar}"/>
+      </Grid>
+      <Grid x:Name="row_libs" Margin="0,0,0,13">
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Libraries" Foreground="#FFFFFF" FontSize="14" FontWeight="SemiBold"/>
+          <TextBlock Text="Screen reading and drawing" Foreground="#6F778A" FontSize="12" Margin="10,2,0,0"/>
+        </StackPanel>
+        <TextBlock x:Name="text_libs" HorizontalAlignment="Right" Foreground="#AAB1C2" FontSize="12"/>
+        <ProgressBar x:Name="bar_libs" Grid.Row="1" Height="6" Margin="0,6,0,0" Maximum="100" Style="{StaticResource Bar}"/>
+      </Grid>
+      <Grid x:Name="row_torch" Margin="0,0,0,13">
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="PyTorch" Foreground="#FFFFFF" FontSize="14" FontWeight="SemiBold"/>
+          <TextBlock Text="Runs Maia" Foreground="#6F778A" FontSize="12" Margin="10,2,0,0"/>
+        </StackPanel>
+        <TextBlock x:Name="text_torch" HorizontalAlignment="Right" Foreground="#AAB1C2" FontSize="12"/>
+        <ProgressBar x:Name="bar_torch" Grid.Row="1" Height="6" Margin="0,6,0,0" Maximum="100" Style="{StaticResource Bar}"/>
+      </Grid>
+      <Grid x:Name="row_model" Margin="0,0,0,13">
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Maia 3" Foreground="#FFFFFF" FontSize="14" FontWeight="SemiBold"/>
+          <TextBlock Text="The human-like hint brain" Foreground="#6F778A" FontSize="12" Margin="10,2,0,0"/>
+        </StackPanel>
+        <TextBlock x:Name="text_model" HorizontalAlignment="Right" Foreground="#AAB1C2" FontSize="12"/>
+        <ProgressBar x:Name="bar_model" Grid.Row="1" Height="6" Margin="0,6,0,0" Maximum="100" Style="{StaticResource Bar}"/>
+      </Grid>
+      <Grid x:Name="row_vc" Margin="0,0,0,13">
+        <Grid.RowDefinitions><RowDefinition/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal">
+          <TextBlock Text="Microsoft C++" Foreground="#FFFFFF" FontSize="14" FontWeight="SemiBold"/>
+          <TextBlock Text="Needed by PyTorch" Foreground="#6F778A" FontSize="12" Margin="10,2,0,0"/>
+        </StackPanel>
+        <TextBlock x:Name="text_vc" HorizontalAlignment="Right" Foreground="#AAB1C2" FontSize="12"/>
+        <ProgressBar x:Name="bar_vc" Grid.Row="1" Height="6" Margin="0,6,0,0" Maximum="100" Style="{StaticResource Bar}"/>
+      </Grid>
+      </StackPanel>
+      <TextBlock x:Name="status" Margin="28,4,28,12" Foreground="#AAB1C2" FontSize="12" TextWrapping="Wrap"/>
+      <CheckBox x:Name="agree" Margin="28,0,28,14" Foreground="#FFFFFF" FontSize="12">
+        <TextBlock TextWrapping="Wrap" Text="I agree not to use Vexmate to cheat: not in online tournaments, games against people, or any contest where help is banned."/>
+      </CheckBox>
+      <Button x:Name="go" IsEnabled="False" Content="INSTALL" Height="46" Margin="28,0,28,24" FontSize="17" FontWeight="Black" FontStyle="Italic">
+        <Button.Template>
+          <ControlTemplate TargetType="Button">
+            <Border x:Name="face" Background="#FF8A3C" CornerRadius="8">
+              <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" TextElement.Foreground="#140802"/>
+            </Border>
+            <ControlTemplate.Triggers>
+              <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="face" Property="Background" Value="#FFA463"/></Trigger>
+              <Trigger Property="IsEnabled" Value="False"><Setter TargetName="face" Property="Background" Value="#6B4A33"/></Trigger>
+            </ControlTemplate.Triggers>
+          </ControlTemplate>
+        </Button.Template>
+      </Button>
+    </StackPanel>
+  </Border>
+</Window>

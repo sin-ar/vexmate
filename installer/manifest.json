@@ -1,0 +1,212 @@
+[
+ {
+  "group": "python",
+  "name": "python.tar.gz",
+  "url": "https://github.com/astral-sh/python-build-standalone/releases/download/20261215/cpython-3.12.16%2B20261215-aarch64-pc-windows-msvc-install_only_stripped.tar.gz",
+  "size": 21431264,
+  "sha256": "64477f2573a4acc1c61310ea50e5d02320da04c0529a61e1f93bc52325b53fcc"
+ },
+ {
+  "group": "engine",
+  "name": "stockfish.zip",
+  "url": "https://github.com/official-stockfish/Stockfish/releases/download/sf_19/stockfish-windows-arm64-universal.zip",
+  "size": 80190536,
+  "sha256": "8372ad3f0d7276deb2c70f801f541ec7db463219fc6d9c7592864e542aa4f401"
+ },
+ {
+  "group": "libs",
+  "name": "anyio-4.16.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+  "size": 134521,
+  "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+ },
+ {
+  "group": "libs",
+  "name": "click-8.5.1-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+  "size": 126163,
+  "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+ },
+ {
+  "group": "libs",
+  "name": "colorama-0.4.6-py2.py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/d1/d6/3965ed04c63042e047cb6a3e6ed1a63a35087b6a609aa3a15ed8ac56c221/colorama-0.4.6-py2.py3-none-any.whl",
+  "size": 25335,
+  "sha256": "4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6"
+ },
+ {
+  "group": "libs",
+  "name": "filelock-4.7.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/98/67/9a25620cfe8714d1cbc824dfa137726f51c3f96907d03481d59dc4b9a826/filelock-4.7.0-py3-none-any.whl",
+  "size": 250968,
+  "sha256": "4683ff145006a0a568ae9ebcacedab5b7c36974ff1852beb8d24eb543b68769b"
+ },
+ {
+  "group": "libs",
+  "name": "fsspec-2026.9.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+  "size": 221738,
+  "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+ },
+ {
+  "group": "libs",
+  "name": "h11-0.16.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+  "size": 37515,
+  "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+ },
+ {
+  "group": "libs",
+  "name": "hf_xet-1.8.2-cp38-abi3-win_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/33/e6/e19427af0bb1ede1f4062c4a30868b97ef754228063d6c64a1bfaccd89af/hf_xet-1.8.2-cp38-abi3-win_arm64.whl",
+  "size": 3981098,
+  "sha256": "f0fda47ce4f11d968dfa6a89656fd46ca49309177578964136b32df517673219"
+ },
+ {
+  "group": "libs",
+  "name": "httpcore2-2.18.2-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/83/18/be7c49a7aa79290e42d8458b6d011d6f10f08f5d2f610fe9a35ed973cf60/httpcore2-2.18.2-py3-none-any.whl",
+  "size": 87423,
+  "sha256": "cd1679a427a9ae15145b8c5489d38f1a2e3eaf800c6172ad5047c4eb0fececf9"
+ },
+ {
+  "group": "libs",
+  "name": "httpx2-2.18.2-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/89/cf/47238c5b6763fb4467dd13e2b5a2c17b95bf96838280421a8f9818655c9b/httpx2-2.18.2-py3-none-any.whl",
+  "size": 100319,
+  "sha256": "fd5a5442460e9ee9ca8c20cb8a804353a6405b53ede0deb63eecc530e357acc9"
+ },
+ {
+  "group": "libs",
+  "name": "huggingface_hub-2.8.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/3f/46/7eaf352186f0255785a32016ea418f1f8a835b660a91c2cf14af70474ed5/huggingface_hub-2.8.0-py3-none-any.whl",
+  "size": 874943,
+  "sha256": "e70940e7dda7b2c49d5bfe521d380501322ba9b96c33745318ffd902793c5ad6"
+ },
+ {
+  "group": "libs",
+  "name": "idna-3.22-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+  "size": 70668,
+  "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+ },
+ {
+  "group": "libs",
+  "name": "jinja2-3.1.6-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+  "size": 134899,
+  "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+ },
+ {
+  "group": "libs",
+  "name": "markupsafe-3.0.4-cp312-cp312-win_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/c5/8e/4c24208776a65878d656996945aacfbfe010d3720d1a98fc0eb8491fc03b/markupsafe-3.0.4-cp312-cp312-win_arm64.whl",
+  "size": 14174,
+  "sha256": "a4bbd2d87dd233b9fc5812160c3d0ffbe42edc22a26ce0469f58479ede633fe9"
+ },
+ {
+  "group": "libs",
+  "name": "mpmath-1.3.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+  "size": 536198,
+  "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+ },
+ {
+  "group": "libs",
+  "name": "mss-10.2.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/f2/c3/313e14f245c79b4c05bd0f3a84a4813aa26fa10f8993aebd91d04c5fad3f/mss-10.2.0-py3-none-any.whl",
+  "size": 67106,
+  "sha256": "e79f428899280e7e64e38365b5bfed683851ebea807eeaeadaf06eb8e0d67197"
+ },
+ {
+  "group": "libs",
+  "name": "networkx-3.7-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+  "size": 2142205,
+  "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0"
+ },
+ {
+  "group": "libs",
+  "name": "numpy-2.5.5-cp312-cp312-win_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/c2/5e/09ae9d0d02fbfe6b160043349bbe73e6bbbbfb2565bb46146dd943687271/numpy-2.5.5-cp312-cp312-win_arm64.whl",
+  "size": 10535386,
+  "sha256": "f6622e32cb46c60bee3b2c7dd7f5c22bdc86fcb8630336b4822ec81c3986111a"
+ },
+ {
+  "group": "libs",
+  "name": "opencv_python-5.1.0.95-cp37-abi3-win_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/fc/a2/4f404c12cdd3d3486f65dd69572a5336bea8bab96d6e1e475b40d5374bef/opencv_python-5.1.0.95-cp37-abi3-win_arm64.whl",
+  "size": 15819422,
+  "sha256": "1c6714e81ddae43726cfd438eb8ae025585f35852e71e9e474620c2eafed71be"
+ },
+ {
+  "group": "libs",
+  "name": "packaging-26.4-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+  "size": 140049,
+  "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+ },
+ {
+  "group": "libs",
+  "name": "pillow-13.0.0-cp312-cp312-win_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/4a/a3/be5a1236efd085b3984e4305da8f179ae9dab80c991d2ad78f2bd5c4c843/pillow-13.0.0-cp312-cp312-win_arm64.whl",
+  "size": 2698943,
+  "sha256": "c3bc8ee0271387e0b1e3ad0ff893645990a656e79bf9c42f4f734a3642b11d51"
+ },
+ {
+  "group": "libs",
+  "name": "pyyaml-6.0.5-cp312-cp312-win_arm64.whl",
+  "url": "https://files.pythonhosted.org/packages/e5/85/e71f0f51dd4fb3583203932ce0c31a203a5f48cfd7056b329073eddf208e/pyyaml-6.0.5-cp312-cp312-win_arm64.whl",
+  "size": 147741,
+  "sha256": "56b07bdc81243a3e010d92823d95058b5a87f8cb145b226b7c0485bce44fae35"
+ },
+ {
+  "group": "libs",
+  "name": "setuptools-84.2.1-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+  "size": 876263,
+  "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+ },
+ {
+  "group": "libs",
+  "name": "sympy-1.14.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+  "size": 6299353,
+  "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+ },
+ {
+  "group": "libs",
+  "name": "tqdm-4.70.2-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl",
+  "size": 80326,
+  "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e"
+ },
+ {
+  "group": "libs",
+  "name": "truststore-0.10.5-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+  "size": 19017,
+  "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"
+ },
+ {
+  "group": "libs",
+  "name": "typing_extensions-4.16.0-py3-none-any.whl",
+  "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+  "size": 45571,
+  "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+ },
+ {
+  "group": "torch",
+  "name": "torch-2.14.1+cpu-cp312-cp312-win_arm64.whl",
+  "url": "https://download.pytorch.org/whl/cpu/torch-2.14.1%2Bcpu-cp312-cp312-win_arm64.whl",
+  "size": 0,
+  "sha256": ""
+ },
+ {
+  "group": "model",
+  "name": "maia3-5m.pt",
+  "url": "https://huggingface.co/UofTCSSLab/Maia3-5M/resolve/main/maia3-5m.pt",
+  "size": 0,
+  "sha256": ""
+ }
+]

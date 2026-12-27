@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.log
+*.log.out
+installed.ok
+python/
+engine/
+downloads/
+user/*
+!user/maia_model/
+user/maia_model/*
+!user/maia_model/README.txt
+VexmateSetup.exe

@@ -1,0 +1,10 @@
+Vexmate uses these projects. Each stays under its own license.
+
+Stockfish 19 (GPL-3.0)          https://github.com/official-stockfish/Stockfish
+Maia-3 code, in app/maia3 (AGPL-3.0, text in app/maia3/LICENSE)
+Maia-3 5M model                 https://huggingface.co/UofTCSSLab/Maia3-5M
+python-chess (GPL-3.0)          https://github.com/niklasf/python-chess
+CPython (PSF license), built by https://github.com/astral-sh/python-build-standalone
+PyTorch (BSD-3-Clause)          https://pytorch.org
+NumPy (BSD), OpenCV (Apache-2.0), Pillow (MIT-CMU), mss (MIT)
+Microsoft Visual C++ Redistributable (Microsoft license terms)
