@@ -33,3 +33,13 @@ With [NSIS](https://nsis.sourceforge.io) installed: `makensis installer/setup.ns
 ## License
 
 AGPL-3.0, see [LICENSE](LICENSE). Other projects used are listed in [THIRD_PARTY_NOTICES.txt](THIRD_PARTY_NOTICES.txt).
+
+## Errors
+
+**The bot can't see the screen or the board**
+1. Make sure the whole board is visible and nothing covers it.
+2. Press **Reload** in the menu.
+3. If it still fails, change the board style or colors, then press **Reload** again.
+
+**Still not working?**
+Take a screenshot and open an Issue on this page.
